@@ -1,0 +1,35 @@
+.app-container {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #f3f4f6;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.navbar a:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+/* Автоматический стиль для активной страницы от NavLink */
+.navbar a.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
